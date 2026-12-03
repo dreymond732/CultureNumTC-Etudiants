@@ -1,69 +1,51 @@
-# TD4 — Évaluation intermédiaire : HTML, CSS et deux serveurs
+# TD4 — Évaluation intermédiaire : HTML, CSS et HTTP
 
-**BUT TC Toulon — S5 · Travail individuel · 2 heures · Barème /20**
+Travail individuel, sans IA. Aucune identité personnelle dans ce fichier.
 
-**Ce fichier est votre relevé d'observations.** Vous devez produire personnellement les modifications HTML et CSS dans `td4/site-a/histoire-web.html`. N'utilisez pas Copilot, les agents IA ou Git pendant l'épreuve. Ne saisissez pas votre identité dans ce rapport ou dans les fichiers HTML : si la remise en ligne est activée, l'identification aura lieu dans le formulaire prévu.
+## Exercices 1 et 2 — HTML et CSS
 
-## 0. Préparer la séance (10 min)
-- Je retrouve les dossiers `td4/site-a/` et `td4/site-b/` :
-- Le fichier HTML que je dois modifier :
-- Le fichier HTML que je dois laisser intact :
+Les modifications sont évaluées directement dans la frise HTML. Aucun commentaire écrit supplémentaire n’est demandé.
 
-## 1. Modifier la frise — HTML et CSS (50 min)
-- La frise conserve-t-elle ses cinq événements d'origine ?
-- Balise `meta name="description"` ajoutée (contenu sans donnée personnelle) :
-- Image insérée avec `src` et `alt` :
-- Tableau : nombre de lignes et de colonnes :
-- Lien extérieur ajouté et URL utilisée :
-- Sélecteur `h1` : deux propriétés CSS choisies et effet constaté :
-- Sélecteur `.frise-item` : deux propriétés CSS choisies et effet constaté :
-- Sélecteur `#creation-web` : deux propriétés CSS choisies et effet constaté :
-- Sélecteur `a:hover` : deux propriétés CSS choisies et effet constaté :
-- Aide-sélecteur : ce qui est surligné quand j'entre `.frise-item` :
-- Une vérification de l'affichage sur écran étroit :
+## Exercice 3 — HTTP guidé
 
-## 2. Deux serveurs : dossiers et ports (25 min)
-| Serveur | Dossier réellement servi | Port | Page demandée dans le navigateur | Code HTTP | Ce que voit le navigateur |
-| --- | --- | --- | --- | --- | --- |
-| A | | 8000 | `histoire-web.html` | | |
-| B | | 8001 | `index.html` | | |
-| B | | 8001 | `histoire-web.html` | | |
+### Dossiers servis
 
-- Terminal du serveur A : une ligne de journal observée pour `GET` :
-- Terminal du serveur B : une ligne de journal observée pour `GET` :
-- Pourquoi le serveur B ne trouve-t-il pas `histoire-web.html` alors que le serveur A la trouve ?
-- Si je modifie le fichier sous `site-a/`, quelle page change à l'actualisation ? Pourquoi ?
+Recopiez les chemins affichés par pwd dans les deux lignes :
+
+- Dossier A :
+- Dossier B :
+
+**Explication fournie :** les deux serveurs fonctionnent sur la même machine Codespaces, mais chacun sert son propre dossier courant. Le port permet de distinguer les deux programmes. Une même fin d’URL peut donc désigner un fichier présent dans site-a et absent de site-b.
+
+### Codes observés
+
+Complétez uniquement la dernière colonne avec le code affiché par curl.
+
+| Serveur | Port | Méthode | Ressource | Code |
+| --- | --- | --- | --- | --- |
+| A | 8000 | GET | histoire-web.html | |
+| B | 8001 | GET | index.html | |
+| B | 8001 | GET | histoire-web.html | |
+| A | 8000 | POST | histoire-web.html | |
+
+**Explication fournie :** GET demande une ressource. POST envoie des données au serveur, par exemple pour traiter un formulaire. Le programme Python http.server utilisé ici sert des fichiers statiques ; il ne possède pas de traitement POST. Un code 501 indique que cette méthode n’est pas implémentée par ce serveur, et non qu’elle est interdite sur le Web.
 
 ### Journal A — port 8000
 
-Copiez ici **les lignes réelles affichées par le terminal A** pour la requête GET trouvée et pour la requête POST. Ne réécrivez pas les réponses de mémoire ; le correcteur cherchera les méthodes, chemins et codes HTTP dans ces lignes.
+Collez les lignes complètes GET et POST du terminal A dans ce bloc.
 
 ```text
-[Collez les lignes GET et POST du terminal A ici, puis effacez cette consigne.]
+[Collez ici les lignes du terminal A.]
 ```
 
 ### Journal B — port 8001
 
-Copiez ici **les lignes réelles du terminal B** correspondant à la page `index.html` trouvée et à la page `histoire-web.html` absente.
+Collez les deux lignes complètes GET du terminal B dans ce bloc.
 
 ```text
-[Collez les deux lignes GET du terminal B ici, puis effacez cette consigne.]
+[Collez ici les lignes du terminal B.]
 ```
 
-## 3. HTTP : GET et POST (20 min)
-- La méthode utilisée par le navigateur pour demander `histoire-web.html` :
-- Code de la requête GET pour un fichier présent :
-- Code de la requête GET pour un fichier absent :
-- Commande `curl` utilisée pour observer GET :
-- Code HTTP obtenu lors de l'envoi d'un POST de démonstration :
-- Une ligne `POST` observée dans le journal du serveur :
-- Pourquoi ce serveur de fichiers ne traite-t-il pas notre POST comme une saisie de formulaire ?
-- Quel logiciel joue le rôle de client et quel logiciel celui de serveur ?
+## Exercice 4 — Remise
 
-## 4. Bilan et copie (15 min)
-- Pourquoi deux serveurs sur la même machine peuvent-ils répondre différemment à un même chemin relatif ?
-- Un élément du HTML ou du CSS que j'ai contrôlé par une observation :
-- J'ai arrêté les deux serveurs avec `Ctrl+C` :
-- J'ai téléchargé une copie locale de `td4/site-a/histoire-web.html` et de ce rapport :
-
-**À déposer dans le correcteur TD4 :** votre page `histoire-web.html` **et** ce rapport `rapport-td4.md`. Le formulaire demande les deux fichiers. Le contrôle automatique examine la structure HTML/CSS et la cohérence technique des journaux recopiés ; deux points de raisonnement restent soumis à une relecture enseignante. **Le score automatique n'est pas une note définitive.** En mode démonstration, le résultat n'est pas enregistré : conservez vos deux fichiers. Ne publiez pas ces documents sur le dépôt GitHub public.
+Enregistrez ce rapport, puis créez td4.zip depuis td4/ avec les dossiers site-a, site-b et ce rapport. Conservez une copie locale. Aucun bilan supplémentaire.

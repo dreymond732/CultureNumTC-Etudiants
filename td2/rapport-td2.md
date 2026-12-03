@@ -32,7 +32,9 @@ Je complète ce document **pendant les exercices**. Je n’y renseigne pas de no
 | Élément | Modification manuelle effectuée | Observation dans le navigateur |
 | --- | --- | --- |
 | `title` de la page | | |
-| Description d'un produit | | |
+| `h1` visible | | |
+| Description du Mug BUT | | |
+| Description du T-shirt Code | | |
 | `img` (chemin et `alt`) | | |
 | Tableau comparatif | | |
 | Lien vers `produits.html` | | |
@@ -44,10 +46,18 @@ Je complète ce document **pendant les exercices**. Je n’y renseigne pas de no
 - Chemin volontairement incorrect :
 - Ce que j'ai observé lorsque l'image était introuvable :
 - Comment j'ai réparé l'erreur :
-- Vérification `curl -I` éventuelle sur HTML et image :
+- Code HTTP observé pour `but-boutique.html` :
+- Code HTTP observé pour `produits.html` :
+- Code HTTP observé pour `images/mug.svg` :
 - Le lien vers `produits.html` et le retour fonctionnent :
-- J'ai conservé une copie locale de `but-boutique.html` :
-- Correcteur accessible ? Si non, fichier conservé :
+- Les deux pages sont enregistrées :
+
+## Exercice 5 — Préparer le ZIP et le dépôt
+- Dossier courant (`pwd`) :
+- Chemins observés dans `td2.zip` :
+- Emplacement de la copie téléchargée (ou blocage) :
+- Pourquoi conserver les chemins relatifs ?
+- Formulaire ZIP ouvert par l’enseignant ? Si non, archive conservée :
 
 ## Bilan
 - Différence entre le contenu source et ce qui est affiché :

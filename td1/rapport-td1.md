@@ -76,6 +76,13 @@ Choisir deux situations du TD, ne remplir que les deux lignes ci-dessous.
 | Première situation : | | | |
 | Seconde situation : | | | |
 
+## Exercice 8 — Créer et transporter une archive ZIP
+- Dossier courant (`pwd`) :
+- Deux chemins observés dans le ZIP :
+- Emplacement après téléchargement (ou blocage rencontré) :
+- Fichiers et dossiers retrouvés après extraction :
+- Pourquoi une page HTML seule peut-elle perdre une image liée ?
+
 ## Bilan personnel
 - Une chose que je comprends mieux maintenant :
 - Une chose que je voudrais revoir :
